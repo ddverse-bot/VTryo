@@ -1,0 +1,7 @@
+{
+  "name": "VTryOn",
+  "description": "An AI-powered virtual try-on platform that uses Gemini to recommend sizes and visualize garments on users.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
